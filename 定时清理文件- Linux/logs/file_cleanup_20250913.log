@@ -1,0 +1,23 @@
+[2025-09-13 21:30:33] [DEBUG] 日志文件: logs/file_cleanup_20250913.log
+[2025-09-13 21:30:33] [INFO] 配置初始化完成 - 目标: /tmp/test_cleanup/test_files, 保留: 7天
+[2025-09-13 21:30:33] [INFO] 启动文件清理任务
+[2025-09-13 21:30:33] [INFO] 预览模式已启用
+[2025-09-13 21:30:33] [INFO] 开始清理操作
+[2025-09-13 21:30:33] [INFO] 目标目录: /tmp/test_cleanup/test_files, 保留天数: 7 天
+[2025-09-13 21:30:33] [INFO] 排除模式: important_*
+[2025-09-13 21:30:33] [DEBUG] 执行查找命令: find '/tmp/test_cleanup/test_files' -type f -mtime +7 ! -name important_*
+[2025-09-13 21:30:33] [INFO] 清理完成，共处理 0 个文件
+[2025-09-13 21:30:33] [INFO] 开始清理日志文件
+[2025-09-13 21:30:33] [INFO] 文件清理任务完成
+[2025-09-13 21:30:40] [DEBUG] 日志文件: logs/file_cleanup_20250913.log
+[2025-09-13 21:30:40] [INFO] 配置初始化完成 - 目标: /tmp/test_cleanup/test_files, 保留: 7天
+[2025-09-13 21:30:40] [INFO] 启动文件清理任务
+[2025-09-13 21:30:40] [INFO] 预览模式已启用
+[2025-09-13 21:30:40] [INFO] 开始清理操作
+[2025-09-13 21:30:40] [INFO] 目标目录: /tmp/test_cleanup/test_files, 保留天数: 7 天
+[2025-09-13 21:30:40] [INFO] 排除模式: important_*
+[2025-09-13 21:30:40] [DEBUG] 执行查找命令: find '/tmp/test_cleanup/test_files' -type f -mtime +7 ! -name important_*
+[2025-09-13 21:30:40] [INFO] [预览] 将删除文件: /tmp/test_cleanup/test_files/old_file_8days.txt (大小: 0)
+[2025-09-13 21:30:40] [INFO] 清理完成，共处理 1 个文件
+[2025-09-13 21:30:40] [INFO] 开始清理日志文件
+[2025-09-13 21:30:40] [INFO] 文件清理任务完成
